@@ -8,6 +8,11 @@ the system well conditioned.
 
 MSc thesis, Sapienza University of Rome — Artificial Intelligence and Robotics.
 
+<p align="center">
+  <img src="media/corda_sloshing_test.gif" width="520" alt="Multi-UAV formation carrying a cable-suspended payload under wind and liquid sloshing (2× speed)">
+  <br><em>Multi-UAV formation carrying a cable-suspended payload under wind and liquid sloshing (2× speed)</em>
+</p>
+
 ## The problem
 
 A formation of drones connected to a payload by motorized cables (winches) has to:
